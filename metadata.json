@@ -1,0 +1,6 @@
+{
+  "name": "ComposeForge",
+  "description": "Interactive Docker Compose workbench, security auditor, Dockerfile generator, and deployment bundle builder for containerized stacks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

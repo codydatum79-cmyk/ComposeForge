@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SQLMap
+Exec=xfce4-terminal --title="SQLMap" --working-directory=/app/applet/kali-config -e "bash -c 'sqlmap --version; echo; sqlmap -h | head -n 28; exec bash'"
+Icon=security-high
+Terminal=false
+Categories=Network;Security;

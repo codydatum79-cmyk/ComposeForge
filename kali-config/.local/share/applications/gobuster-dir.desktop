@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Gobuster
+Exec=xfce4-terminal --title="Gobuster" --working-directory=/app/applet/kali-config -e "bash -c 'gobuster version; gobuster --help; exec bash'"
+Icon=system-search
+Terminal=false
+Categories=Network;Security;

@@ -1,0 +1,38 @@
+# Minimal dark taskbar for kali-linux
+panel_items = LTSC
+panel_size = 100% 34
+panel_margin = 0 0
+panel_padding = 8 0 6
+panel_background_id = 1
+panel_position = bottom center horizontal
+panel_layer = top
+taskbar_mode = single_desktop
+taskbar_padding = 4 2 4
+task_icon = 0
+task_text = 1
+task_maximum_size = 200 30
+task_font = Sans 9
+task_font_color = #E2E8F0 100
+task_active_font_color = #FFFFFF 100
+task_background_id = 2
+task_active_background_id = 3
+launcher_padding = 6 2 8
+launcher_icon_size = 20
+time1_format = %H:%M %Z
+time1_font = Monospace 9
+clock_font_color = #E2E8F0 100
+clock_padding = 8 0
+systray_padding = 4 0 4
+
+rounded = 0
+background_color = #0F172A 95
+border_width = 1
+border_color = #1E293B 100
+
+rounded = 4
+background_color = #1E293B 80
+border_width = 0
+
+rounded = 4
+background_color = #0284C7 90
+border_width = 0

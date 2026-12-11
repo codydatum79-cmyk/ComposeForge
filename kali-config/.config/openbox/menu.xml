@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<openbox_menu xmlns="http://openbox.org/3.4/menu">
+  <menu id="root-menu" label="kali-linux">
+    <item label="Terminal (xfce4-terminal)">
+      <action name="Execute"><command>xfce4-terminal --working-directory=/app/applet/kali-config</command></action>
+    </item>
+    <item label="File Manager (pcmanfm)">
+      <action name="Execute"><command>pcmanfm /app/applet/kali-config</command></action>
+    </item>
+    <item label="System Monitor (htop)">
+      <action name="Execute"><command>xfce4-terminal -e htop</command></action>
+    </item>
+    <item label="Network Scanner (nmap --help)">
+      <action name="Execute"><command>xfce4-terminal -e "bash -c 'nmap -V; echo; nmap --help | head -n 25; exec bash'"</command></action>
+    </item>
+    <separator />
+    <item label="Reconfigure Openbox">
+      <action name="Reconfigure"/>
+    </item>
+  </menu>
+</openbox_menu>

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Nmap Scanner
+Exec=xfce4-terminal --title="Nmap" --working-directory=/app/applet/kali-config -e "bash -c 'nmap -V; echo; nmap --help | head -n 25; exec bash'"
+Icon=utilities-terminal
+Terminal=false
+Categories=Network;Security;

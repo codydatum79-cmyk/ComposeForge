@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Kali Terminal
+Exec=xfce4-terminal --working-directory=/app/applet/kali-config
+Icon=utilities-terminal
+Terminal=false
+Categories=System;TerminalEmulator;

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Tshark Packet Analyzer
+Exec=xfce4-terminal --title="Tshark" --working-directory=/app/applet/kali-config -e "bash -c 'tshark -v | head -n 4; exec bash'"
+Icon=network-wired
+Terminal=false
+Categories=Network;Security;

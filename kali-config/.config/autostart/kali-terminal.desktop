@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Kali Welcome Terminal
+Exec=xfce4-terminal --title="kali-linux (kali)" --geometry=102x26+80+65 --working-directory=/app/applet/kali-config -e /app/applet/.runtime-workspace/welcome.sh
+Icon=utilities-terminal
+Terminal=false
+OnlyShowIn=XFCE;

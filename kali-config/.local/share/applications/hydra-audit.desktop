@@ -1,0 +1,8 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=THC Hydra
+Exec=xfce4-terminal --title="Hydra" --working-directory=/app/applet/kali-config -e "bash -c 'hydra -h | head -n 22; exec bash'"
+Icon=dialog-password
+Terminal=false
+Categories=Network;Security;
